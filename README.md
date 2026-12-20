@@ -1,102 +1,84 @@
-# Hi there, I'm Muhammad Mubeen
-
-**Full-Stack & AI Engineer** | RAG & LLM Systems | Medical AI | Geospatial Deep Learning
-Full-Stack & AI Engineer @ Pulmonics Plus (USA, remote) | BS Computer Science, FAST-NUCES (2026)
-
-> **Open to freelance and contract work.** I work on US business hours (9 AM – 5:30 PM EST) and have shipped production systems for a US healthcare company.
-
----
-
-## About Me
-
-I build **production AI systems end to end**: from the database and backend, through the LLM or deep learning model, to the web app the user actually touches.
-Most of my recent work is in **healthcare**: HIPAA-ready serverless platforms, clinical RAG chatbots, and telehealth infrastructure. I also do research in medical imaging and satellite-based flood mapping.
+<h1 align="center">Muhammad Mubeen</h1>
+<p align="center"><strong>Full-Stack & AI Engineer · Applied AI Researcher</strong></p>
+<p align="center">Healthcare AI · Computer Vision · Multimodal Deep Learning · RAG & Cloud Engineering</p>
+<p align="center">
+  <a href="https://muhammad-mubeen.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-mubeen-ml/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.kaggle.com/muhammadmubeenxt">Kaggle</a> &nbsp;·&nbsp;
+  <a href="mailto:mubeenvr27@gmail.com">Email</a>
+</p>
 
 ---
 
-## Current Work
+## About me
 
-### Pulmonics Plus – Full-Stack & AI Engineer (Remote, USA)
-- **Priority Home Monitor:** HIPAA-ready serverless web platform on Next.js 14 and AWS Amplify
-- **Clinical RAG chatbot:** Amazon Bedrock (Claude Haiku + Titan Embeddings v2), answering strictly from verified clinical content, with staff handoff, honeypot bot defense and DOMPurify XSS sanitization
-- **Sub-millisecond intent routing:** pgvector cosine similarity against pre-computed cluster centroids, skipping unnecessary LLM calls
-- **Event-driven ingestion:** AWS Lambda + S3 triggers that chunk, embed and index new PDFs automatically
-- **MediMeet:** telehealth platform integrating self-hosted Jitsi video visits with OpenEMR, with department-scoped role-based access control
-- Supervising interns on a DVC-versioned respiratory-sound dataset (DagsHub, Label Studio)
+I'm a **Full-Stack & AI Engineer at Pulmonics Plus**, a Texas-based healthcare company, working remotely from Pakistan. I graduated from **FAST-NUCES Lahore in 2026** with a BS in Computer Science.
 
-### MANZAR – Multi-Sensor Flood Detection
-- Fusing Sentinel-1 SAR and Sentinel-2 optical imagery on **UNet++ with CBAM attention** and Focal Tversky Loss
-- Satellite processing pipelines for PRSS-1 (0.98 m) and Sentinel-2 data, in collaboration with SUPARCO and FFC
-- Paper in preparation for a remote sensing journal
+I build production-oriented AI applications, from data pipelines and model development to backend services, cloud infrastructure and user interfaces. Alongside engineering, I research the reliability of multimodal learning across medical imaging and remote sensing.
 
-### Medical Imaging Research
-- Evaluating 3D lung tumor segmentation architectures on PET/CT (Lung-PET-CT-Dx)
-- Missing-modality imputation for brain MRI (BraTS 2021), trained on Oracle Cloud Infrastructure
+**Open to funded graduate research opportunities (Fall 2027), research collaborations, and remote engineering opportunities** in artificial intelligence, data science, computer vision and healthcare technology.
 
----
+## Selected work
 
-## Experience
+### Research & applied AI
 
-- **Pulmonics Plus** – Full-Stack & AI Engineer *(Apr 2026 – Present)*
-  Medical AI pipelines, RAG systems and telehealth infrastructure for a Texas-based healthcare company
+| Project | Focus |
+| --- | --- |
+| **[Dual-Stream UNet++ for Flood Inundation Mapping](https://github.com/mubeenvr27/Flood-Inundation-Mapping-)** | Research code for Sentinel-1/Sentinel-2 fusion, benchmark evaluation and ablation experiments on accuracy and robustness under missing inputs. |
+| **[Brain Tumor Segmentation & Radiogenomics](https://github.com/mubeenvr27/Advanced-Computational-Frameworks-for-Volumetric-Brain-Tumor-Segmentation-and-Radiogenomic-Modeling)** | 3D multimodal MRI segmentation with Swin UNETR, BraTS 2021, radiogenomic modeling and explainability. Research prototype. |
+| **[MANZAR — Flood Detection Module](https://github.com/mubeenvr27/MANZAR-Flooding-Model)** | Multi-sensor satellite image processing and semantic segmentation for a geospatial intelligence platform. |
+| **[MANZAR Scout Hunter](https://github.com/mubeenvr27/MANZAR-Scout-Hunter)** | Automated literature discovery and analysis using arXiv, Gemini, LlamaParse, n8n and Docker. |
+| **[Eye Contact & Engagement Analysis](https://github.com/mubeenvr27/Eye-Contact-and-Engagement-Analysis)** | Real-time computer vision prototype combining ResNet-18 and MediaPipe iris tracking. |
 
-- **Samsung Pakistan** – AI Trainee *(Jan – May 2026)*
-  Brain tumor segmentation platform with Swin UNETR (BraTS 2021), XGBoost radiogenomics and Grad-CAM explainability
+### Data science & software engineering
 
-- **Orange Tree Foundation** – Automation Lead *(Jan 2024 – Aug 2026)*
-  Built an automated attendance system that reduced manual reporting effort by 80%
+| Project | Focus |
+| --- | --- |
+| **[Credit Card Fraud Detection](https://github.com/mubeenvr27/Credit-Card-Fraud-Detection)** | Imbalanced classification, feature engineering and supervised machine learning. |
+| **[Google Advanced Data Analytics Capstone](https://github.com/mubeenvr27/Google-Advance-Data-Analytics-Machine-learning-Project)** | Employee attrition analysis and predictive modeling in a simulated business case. |
+| **[Real-Time Sales Forecasting](https://github.com/mubeenvr27/real-time-sales-forecasting)** | Time-series forecasting, inventory alerts and an interactive analytics dashboard. |
+| **[Attendance Automation](https://github.com/mubeenvr27/OTF-Attendance-System)** | Automated Zoom attendance processing and Google Sheets reporting, reducing manual reporting effort by approximately 80%. |
+| **[Personal Portfolio](https://github.com/mubeenvr27/portfolio-site)** | Full-stack portfolio documenting my engineering work, research directions and technical experience. |
 
-- **ABMH Construction** – Software Engineer Intern *(Jun – Aug 2025)*
-  Responsive company website with React + Vite
+## Research interests
 
----
+- **Reliable multimodal deep learning:** modality fusion, missing-input robustness, ablation studies and reproducible model evaluation.
+- **Medical imaging:** 3D brain tumor segmentation, missing-modality MRI learning, PET/CT fusion and CT airway segmentation.
+- **Geospatial AI:** satellite-based environmental monitoring, remote sensing and flood inundation mapping.
+- **Applied AI and data science:** retrieval-augmented generation, predictive modeling, data pipelines and intelligent automation.
 
-## Tech Stack
+**Manuscript under review at Springer Nature:** evaluating dual-stream UNet++ for flood segmentation when selected Sentinel-1 and Sentinel-2 inputs are removed together. See the [research repository](https://github.com/mubeenvr27/Flood-Inundation-Mapping-) for the public implementation. The manuscript is not yet published.
 
-**AI, LLMs & RAG**
-`Amazon Bedrock` `Claude` `Gemini 2.5 Flash` `pgvector` `LlamaParse` `n8n`
+## Professional experience
 
-**Machine Learning & Computer Vision**
-`PyTorch` `TensorFlow` `Scikit-learn` `XGBoost` `OpenCV` `MediaPipe`
+| Role | Organization |
+| --- | --- |
+| Full-Stack & AI Engineer · Current | **Pulmonics Plus** — healthcare AI, RAG, telehealth and AWS-based software infrastructure |
+| AI Trainee · 2026 | **Samsung Pakistan / Samsung Innovation Campus** — multimodal brain tumor segmentation and radiogenomics |
+| Automation Lead · 2024–2026 | **Orange Tree Foundation** — attendance analytics and process automation |
+| Software Engineer Intern · 2025 | **ABMH** — responsive web application development |
 
-**Web & Backend**
-`Next.js` `React` `TypeScript` `FastAPI` `Django` `Flask` `Redis` `Celery`
+My professional healthcare work includes retrieval and document ingestion, vector search, telehealth integration, respiratory sound annotation workflows and cloud deployment. Public descriptions are limited to project overviews; proprietary code and patient data are not shared here. Research prototypes are not clinically validated diagnostic tools.
 
-**Cloud & DevOps**
-`AWS (Lambda, S3, RDS, Amplify, ECS, EC2)` `Docker` `Oracle Cloud` `PostgreSQL`
+## Technical toolkit
 
-**Data & MLOps**
-`Pandas` `NumPy` `DVC` `DagsHub` `Label Studio`
+| Area | Technologies |
+| --- | --- |
+| Machine learning & vision | Python, PyTorch, TensorFlow, MONAI, scikit-learn, XGBoost, OpenCV, MediaPipe |
+| LLMs & retrieval | Amazon Bedrock, Claude, Gemini, pgvector, LlamaParse, n8n |
+| Data science & MLOps | pandas, NumPy, SQL, DVC, DagsHub, Label Studio |
+| Full-stack development | TypeScript, JavaScript, Next.js, React, Django, FastAPI, Flask, PostgreSQL, Redis, Celery |
+| Cloud & deployment | AWS, Oracle Cloud, Docker, Git |
+| Geospatial | GDAL, Rasterio, GeoPandas, QGIS, Mapbox |
 
-**Geospatial**
-`GDAL` `Rasterio` `GeoPandas` `QGIS` `Mapbox`
+## Education & learning
 
-**Languages**
-`Python` `TypeScript` `JavaScript` `SQL` `C++`
+**BS Computer Science** — FAST-NUCES Lahore · 2022–2026
 
----
+Final-year project: **MANZAR — Mapping & Analytics for National Zonal Assessment & Research**, a geospatial intelligence platform covering flood mapping, land-use classification and environmental monitoring.
 
-## Featured Projects
-
-- **[MANZAR](#)** – Multi-sensor flood detection with SAR + optical fusion (UNet++, CBAM)
-- **[Research Scout Pipeline](#)** – Autonomous arXiv discovery, parsing and summarization with n8n, Gemini 2.5 Flash, LlamaParse and Docker, with multi-key API failover
-- **[Brain Tumor Segmentation Platform](#)** – Swin UNETR on multi-modal MRI with a Flask API and Grad-CAM
-- **[Engagement Detection System](#)** – Real-time attention tracking with ResNet-18 + MediaPipe, solving webcam domain shift
-- **[EEG Theta Wave Sonification](#)** – Converts EDF EEG recordings to audio with parallel processing
-- **[Inventory Forecasting System](#)** – ARIMA + LSTM demand forecasting with FastAPI and Streamlit
-- **[Attendance Automation](https://github.com/mubeenvr27/OTF-Attendance-System)** – Google Apps Script + Zoom data, 80% less manual reporting
-- **[Fraud Detection System](#)** – ML-based anomaly detection
+Selected credentials: DeepLearning.AI Machine Learning and Deep Learning specializations, Google Advanced Data Analytics and Data Analytics professional certificates, AWS Academy Cloud Foundations, and Samsung Innovation Campus.
 
 ---
 
-## Connect
-
-- **LinkedIn:** https://linkedin.com/in/mubeenvr27
-- **Email:** mubeenvr27@gmail.com
-- **Kaggle:** https://www.kaggle.com/muhammadmubeenxt
-
----
-
-## Fun Fact
-
-Built a Tetris clone in Assembly language. It made me respect Python a lot more.
+Interested in collaborating on reliable AI, healthcare technology, data science or research engineering? [Explore my portfolio](https://muhammad-mubeen.netlify.app/) or [connect on LinkedIn](https://www.linkedin.com/in/muhammad-mubeen-ml/).
