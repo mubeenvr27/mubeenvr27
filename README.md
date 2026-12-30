@@ -1,6 +1,6 @@
 <h1 align="center">Muhammad Mubeen</h1>
-<p align="center"><strong>Full-Stack & AI Engineer · Applied AI Researcher</strong></p>
-<p align="center">Healthcare AI · Computer Vision · Multimodal Deep Learning · RAG & Cloud Engineering</p>
+<p align="center"><strong>AI & Full-Stack Engineer · Applied AI Researcher</strong></p>
+<p align="center">RAG · LLM Applications · SaaS · Workflow Automation · Healthcare AI · Computer Vision</p>
 <p align="center">
   <a href="https://muhammad-mubeen.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/muhammad-mubeen-ml/">LinkedIn</a> &nbsp;·&nbsp;
@@ -14,9 +14,18 @@
 
 I'm a **Full-Stack & AI Engineer at Pulmonics Plus**, a Texas-based healthcare company, working remotely from Pakistan. I graduated from **FAST-NUCES Lahore in 2026** with a BS in Computer Science.
 
-I build production-oriented AI applications, from data pipelines and model development to backend services, cloud infrastructure and user interfaces. Alongside engineering, I research the reliability of multimodal learning across medical imaging and remote sensing.
+I build AI solutions for international businesses, from data pipelines and model development to backend services, cloud infrastructure and user interfaces. Alongside engineering, I research the reliability of multimodal learning across medical imaging and remote sensing.
 
 **Open to funded graduate research opportunities (Fall 2027), research collaborations, and remote engineering opportunities** in artificial intelligence, data science, computer vision and healthcare technology.
+
+## How I can help
+
+- **AI & document intelligence:** RAG, semantic search, document processing and LLM applications.
+- **Full-stack SaaS:** React/Next.js interfaces, Python APIs, PostgreSQL and AWS deployments.
+- **Workflow automation:** reporting, integrations and human-reviewed operational workflows.
+- **Applied AI research:** reproducible experiments in computer vision, multimodal learning and data science.
+
+Explore [case studies, demos and engineering services](https://muhammad-mubeen.netlify.app/#case-studies), or [get in touch](https://muhammad-mubeen.netlify.app/#contact).
 
 ## Selected work
 
