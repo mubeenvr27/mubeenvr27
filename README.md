@@ -56,7 +56,7 @@ Explore [case studies, demos and engineering services](https://muhammad-mubeen.n
 - **Geospatial AI:** satellite-based environmental monitoring, remote sensing and flood inundation mapping.
 - **Applied AI and data science:** retrieval-augmented generation, predictive modeling, data pipelines and intelligent automation.
 
-**Manuscript under review at Springer Nature:** evaluating dual-stream UNet++ for flood segmentation when selected Sentinel-1 and Sentinel-2 inputs are removed together. See the [research repository](https://github.com/mubeenvr27/Flood-Inundation-Mapping-) for the public implementation. The manuscript is not yet published.
+**First-author manuscript submitted to the Journal of Applied Remote Sensing (SPIE), 28 December 2026:** evaluating dual-stream UNet++ for flood segmentation when selected Sentinel-1 and Sentinel-2 inputs are removed together. See the [research repository](https://github.com/mubeenvr27/Flood-Inundation-Mapping-) for the public implementation. The manuscript is not yet published.
 
 ## Professional experience
 
